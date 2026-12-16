@@ -3,6 +3,8 @@ import matplotlib.pyplot as plt
 
 g = 9.8  # Acceleration due to gravity (m/s^2)
 
+Name=input("Enter your name: ")
+
 def simulate_projectile(u, theta_deg):
     """Calculates kinematic parameters and trajectory coordinates."""
     theta = np.radians(theta_deg)
