@@ -106,4 +106,4 @@ while True:
 
 print("\nSimulation complete. Close the plot window to exit.")
 plt.ioff()
-plt.show()
+
